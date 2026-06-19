@@ -1,0 +1,16 @@
+export const project = [
+  ["Project Management Certification", "https://www.pmpcertificationcourse.com/offers/project-management-certification-training-courses", "pmpcertificationcourse.com"],
+  ["IEMA Certification Training", "https://www.theknowledgeacademy.com/offers/iema-certification-training-courses/", "theknowledgeacademy.com"],
+  ["Xero Certification Training", "https://www.theknowledgeacademy.com/offers/xero-certification-training-courses/", "theknowledgeacademy.com"],
+  ["IBM Certification Training", "https://www.theknowledgeacademy.com/offers/ibm-certification-training-course/", "theknowledgeacademy.com"],
+  ["HR Courses Hub", "https://www.theknowledgeacademy.com/offers/hr-courses/", "theknowledgeacademy.com"],
+  ["PRINCE2 — Training Locations", "https://www.prince2training.co.uk/locations", "prince2training.co.uk"],
+  ["PMP — Course Locations", "https://www.pmpcertificationcourse.com/locations", "pmpcertificationcourse.com"],
+  ["MPES Learning", "https://www.mpeslearning.com/", "mpeslearning.com"],
+  ["Oakwood International", "https://www.oakwoodinternational.com/", "oakwoodinternational.com"],
+  ["PRINCE2 Training", "https://www.prince2training.net/", "prince2training.net"],
+  ["ISO Certified Courses", "https://www.isocertifiedcourses.com/", "isocertifiedcourses.com"],
+  ["ITIL Training Academy", "https://www.itil.org.uk/", "itil.org.uk"],
+  ["PRINCE2 Training (UK)", "https://prince2training.co.uk", "prince2training.co.uk"],
+  ["Training Deals", "https://www.trainingdeals.co.uk/", "trainingdeals.co.uk"],
+];
